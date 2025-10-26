@@ -1,0 +1,44 @@
+enum UserRole {
+  SUPER_ADMIN
+  ADMIN
+  SELLER
+  CUSTOMER
+}
+
+enum UserStatus {
+  ACTIVE
+  DEACTIVATED
+  SUSPENDED
+}
+
+enum Gender {
+  MALE
+  FEMALE
+  OTHERS
+}
+
+enum OrderStatus {
+  PENDING
+  PROCESSING
+  PAID
+  PACKED
+  SHIPPED
+  DELIVERED
+  CANCELLED
+  REFUNDED
+}
+
+enum PaymentStatus {
+  UNPAID
+  PAID
+  FAILED
+  REFUNDED
+  DECLINED
+}
+
+enum PaymentGateway {
+  STRIPE
+  BKASH
+  SSLCOMMERZ
+  CASH_ON_DELIVERY
+}

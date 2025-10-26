@@ -1,0 +1,28 @@
+model Product {
+  id               String        @id @default(uuid())
+  sku              String        @unique
+  name             String
+  featuredImage String
+  relatedImages String[]
+  slug             String        @unique
+  shortDescription      String?
+  longDescription      String?
+  price            Float
+  orderCount Int
+  createdAt        DateTime      @default(now())
+  updatedAt        DateTime      @updatedAt
+
+  categories       Category[]
+  reviews          Review[]
+}
+
+model Category {
+  id          String    @id @default(uuid())
+  name        String
+  slug        String    @unique
+  description String?
+  parentId    String?
+  products    Product[]
+  createdAt   DateTime  @default(now())
+  updatedAt   DateTime  @updatedAt
+}
